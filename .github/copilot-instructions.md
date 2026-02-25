@@ -1,0 +1,5 @@
+- [x] Estrutura de testes Cypress criada com PageObjects.
+- [x] Sem Cucumber.
+- [x] README.md com instruções.
+- [ ] Instalar dependências.
+- [ ] Rodar testes.

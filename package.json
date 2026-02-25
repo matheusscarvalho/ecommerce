@@ -1,0 +1,14 @@
+{
+  "name": "automacao-avivatec-cypress",
+  "version": "1.0.0",
+  "description": "Estrutura de testes frontend com Cypress e PageObjects",
+  "scripts": {
+    "cypress:open:dev": "cypress open --config-file config/dev.config.js",
+    "cypress:open:qa": "cypress open --config-file config/qa.config.js",
+    "cypress:run:dev": "cypress run --config-file config/dev.config.js",
+    "cypress:run:qa": "cypress run --config-file config/qa.config.js"
+  },
+  "devDependencies": {
+    "cypress": "15.10.0"
+  }
+}
